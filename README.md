@@ -28,9 +28,14 @@
 * `Assets/Scripts/` – C#-Skripte
 * `Assets/Media/` – Sprites,  Panoramabilder, Videos, Material+Shader für die Ansichten
 
+## Builds
+
+Fertige Builds für Meta und Pico Headsets gibt es im [Releases Tab](https://github.com/MITZukdd/VR-OP-Saal/releases).
+Diese wurden jeweils auf der Meta Quest 3 und der Pico Neo 3 Pro getestet, können aber auch mit anderen Headsets der jeweiligen Hersteller kompatibel sein.
+
 ## Mehr Materialien
 
-Mehr Informationen zum Projekt sowie fertige Builds für die Meta Quest 3 und die Pico Neo 3 Pro findet ihr auf \[Twillo]()
+Mehr Informationen zum Projekt sowie Anleitungen zur Installation und Nutzung findet ihr auf [Twillo](https://www.twillo.de/edu-sharing/components/render/4e954e47-54bf-43f7-954e-4754bff3f74d).
 
 ## Lizenz
 
